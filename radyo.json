@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:24:30Z",
+  "updated": "2026-12-10T08:27:41Z",
   "note": "VPS2 tarafindan otomatik guncellenir (aura-site-radyo.timer).",
   "radios": [
     {
@@ -8,7 +8,7 @@
         "tr": "Global Hits",
         "en": "Global Hits"
       },
-      "id": "-7h9TySFlXU"
+      "id": "udoFS607NtI"
     },
     {
       "k": "turkce",
@@ -16,7 +16,7 @@
         "tr": "Türkçe",
         "en": "Turkish"
       },
-      "id": "baxyYl6G_u0"
+      "id": "s8aiQRzYIRo"
     },
     {
       "k": "latino",
@@ -24,15 +24,7 @@
         "tr": "Latino",
         "en": "Latino"
       },
-      "id": "TAG2cNXX8wY"
-    },
-    {
-      "k": "phonk",
-      "n": {
-        "tr": "Global Slow",
-        "en": "Global Slow"
-      },
-      "id": "Lj9IKEkRXZ8"
+      "id": "MbkExtUB65A"
     }
   ]
 }
