@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:28:58Z",
+  "updated": "2026-12-10T17:27:09Z",
   "note": "VPS2 tarafindan otomatik guncellenir (aura-site-radyo.timer).",
   "radios": [
     {
@@ -24,7 +24,23 @@
         "tr": "Latino",
         "en": "Latino"
       },
-      "id": "MbkExtUB65A"
+      "id": "FbsQoG6fGOE"
+    },
+    {
+      "k": "sitemkar",
+      "n": {
+        "tr": "Sitemkâr Radyo",
+        "en": "Sitemkâr Radio"
+      },
+      "id": "6bI0OG3Z08Y"
+    },
+    {
+      "k": "velvet",
+      "n": {
+        "tr": "Velvet Snow",
+        "en": "Velvet Snow"
+      },
+      "id": "FVyPPd4SFzE"
     }
   ]
 }
