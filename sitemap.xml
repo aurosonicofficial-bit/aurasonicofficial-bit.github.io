@@ -1,8 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.aurasonicofficial.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.aurasonicofficial.com/radyo/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.aurasonicofficial.com/odeme/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.aurasonicofficial.com/mektup.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.aurasonicofficial.com/kosullar.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.aurasonicofficial.com/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/radyo.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/radyo/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/sanatcilar.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/hakkimizda.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/vizyon.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/sanatcilar-icin.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/magaza.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/telif.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/mektup.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/iletisim.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/egitim/sketchup-mimari/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/egitim/sketchup/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/egitim/sketchup/bolum-2/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/egitim/sketchup/bolum-3/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/kosullar.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.aurasonicofficial.com/privacy.html</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
