@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:22:30Z",
+  "updated": "2026-12-27T16:52:47Z",
   "note": "VPS2 tarafindan otomatik guncellenir (aura-site-radyo.timer).",
   "radios": [
     {
@@ -17,14 +17,6 @@
         "en": "Turkish"
       },
       "id": "l_8CErD8VVU"
-    },
-    {
-      "k": "latino",
-      "n": {
-        "tr": "Latino",
-        "en": "Latino"
-      },
-      "id": "Xn-qKLaU-GU"
     },
     {
       "k": "sitemkar",
