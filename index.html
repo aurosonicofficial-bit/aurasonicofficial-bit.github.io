@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="6_P8sunQylEFyNhS5YM8w2CasJ6cG9dgKu7n2po1-nY" />
 <title>AURA SONIC OFFICIAL — Bağımsız Müzik Şirketi</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AURA SONIC OFFICIAL — bağımsız müzik şirketi. Sanatçılarımız, müziğimiz, dünyaya açılan ses.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="AURA SONIC OFFICIAL: Londra ve İzmir'de bağımsız müzik şirketi. Sanatçılarımız, 7/24 canlı radyolarımız, 2.415 tescilli eserimiz ve mağazamız.">
 <meta name="author" content="AURA SONIC OFFICIAL GROUP">
 <link rel="canonical" href="https://www.aurasonicofficial.com/">
 <meta property="og:type" content="website">
@@ -24,191 +24,274 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TLFGYP8XR2');</script>
 
 <link rel="icon" href="aurasonicofficial-logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--gold:#C9A84C;--gold2:#E8C96A}
-html,body{height:100%}
-body{font-family:'Montserrat',sans-serif;background:#0a0a0a;color:#fff;overflow:hidden;height:100vh}
-a{color:inherit;text-decoration:none}
-
-/* SLIDESHOW */
-.stage{position:fixed;inset:0;background:#0a0a0a}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
-.slide.active{opacity:1}
-.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(1) contrast(1.05) brightness(.95)}
-.slide.active img{animation:kb 8s ease-out forwards}
-@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.1)}}
-/* güçlü alt gradyan — yazı asla kaybolmaz */
-.slide::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0,transparent 20%,transparent 45%,rgba(10,10,10,.85) 80%,rgba(10,10,10,.97) 100%)}
-
-/* ARTIST NAME — footer'ın üstünde, güvenli alanda */
-.slide-name{position:absolute;left:0;right:0;bottom:128px;text-align:center;z-index:5;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(36px,5.5vw,82px);letter-spacing:1px;color:var(--gold2);text-shadow:0 3px 30px rgba(0,0,0,.85);opacity:0;transform:translateY(16px);transition:.9s .4s}
-.slide.active .slide-name{opacity:1;transform:translateY(0)}
-.slide-genre{position:absolute;left:0;right:0;bottom:104px;text-align:center;z-index:5;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,.78);opacity:0;transition:.9s .6s}
-.slide.active .slide-genre{opacity:1}
-
-/* TOP LOGO */
-.topbar{position:fixed;top:10px;left:78px;z-index:50;display:flex;align-items:center;pointer-events:none;transition:transform .45s cubic-bezier(.4,0,.2,1),opacity .35s ease}
-.topbar img{height:128px;filter:drop-shadow(0 4px 20px rgba(0,0,0,.75))}
-/* menü açılınca logo sola çekilir, kapanınca yerine döner */
-body.menu-open .topbar{transform:translateX(-150%);opacity:0}
-
-/* MENU BUTTON (gold) */
-.menu-btn{position:fixed;top:0;left:0;z-index:60;width:60px;height:60px;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:.25s}
-.menu-btn:hover{background:var(--gold2)}
-.menu-btn span{width:24px;height:2px;background:#0a0a0a;transition:.3s}
-
-/* TOP-RIGHT (dil) */
-.lang-btn{position:fixed;top:0;right:0;z-index:30;height:60px;padding:0 24px;background:rgba(18,18,18,.9);display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:2px;cursor:pointer}
-.lang-btn span{opacity:.5;transition:.2s}
-.lang-btn span.on{opacity:1;color:var(--gold)}
-.lang-btn span:hover{opacity:1}
-
-/* ARROWS */
-.nav-arrow{position:fixed;right:0;z-index:25;width:50px;height:52px;background:rgba(15,15,15,.8);display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;font-size:22px;transition:.25s;border:none}
-.nav-arrow:hover{background:var(--gold);color:#0a0a0a}
-.nav-prev{top:calc(50% - 52px)}
-.nav-next{top:50%}
-
-/* DOTS */
-.dots{position:fixed;bottom:70px;left:0;right:0;z-index:15;display:flex;justify-content:center;gap:8px}
-.dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:.3s}
-.dot.on{background:var(--gold);width:22px;border-radius:3px}
-
-/* FOOTER */
-.foot{position:fixed;bottom:0;left:0;right:0;z-index:20;height:46px;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:11px;color:rgba(255,255,255,.55)}
-.foot-social{display:flex;gap:20px;font-size:15px}
-.foot-social a{opacity:.7;transition:.2s}
-.foot-social a:hover{opacity:1;color:var(--gold)}
-.foot-legal{display:flex;gap:14px}
-.foot-legal a:hover{color:var(--gold)}
-
-/* SOL AÇILIR MENÜ (UMG tarzı) */
-.drawer{position:fixed;top:0;left:0;bottom:0;width:340px;max-width:84vw;z-index:55;background:#0d0d0d;border-right:1px solid rgba(201,168,76,.18);transform:translateX(-100%);transition:.4s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:90px 0 30px}
-.drawer.open{transform:translateX(0)}
-.drawer-overlay{position:fixed;inset:0;z-index:54;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:.4s}
-.drawer-overlay.open{opacity:1;pointer-events:auto}
-.drawer nav{flex:1;display:flex;flex-direction:column}
-.drawer nav a{padding:15px 36px;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.82);border-left:3px solid transparent;transition:.22s}
-.drawer nav a:hover{color:var(--gold);border-left-color:var(--gold);background:rgba(201,168,76,.05)}
-.drawer-foot{padding:24px 36px 0;border-top:1px solid rgba(255,255,255,.07);margin-top:18px}
-.drawer-foot .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:2px;padding:10px 16px;border-radius:4px;line-height:1.3;text-align:center}
-.drawer-foot .c{font-size:11px;color:rgba(255,255,255,.45);margin-top:16px;line-height:1.7}
-
-@media(max-width:640px){.foot-legal{display:none}.topbar img{height:40px}.slide-name{bottom:118px}.slide-genre{bottom:98px}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#050505">
+<script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,'',location.pathname.replace(/index\.html$/,'')+location.search+location.hash)</script>
+<link rel="stylesheet" href="assets/vip/ana.css">
 </head>
-<body>
-<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">AURA SONIC OFFICIAL, Bağımsız Müzik Şirketi</h1>
+<body class="evde">
+<a class="atla" href="#yeni" data-en="Skip to content">İçeriğe geç</a>
+<canvas id="sahne" aria-hidden="true"></canvas>
 
-<div class="stage" id="stage"></div>
-
-<div class="topbar">
-  <img src="aura-logo-gold.png" alt="AURA SONIC OFFICIAL" onerror="this.src='aurasonicofficial-logo.png'">
-</div>
-
-<!-- MENU BUTTON -->
-<div class="menu-btn" id="menuBtn"><span></span><span></span><span></span></div>
-
-<!-- DİL -->
-<div class="lang-btn">
-  <span class="on" data-lang="tr" onclick="setLang('tr')">TR</span>
-  <span data-lang="en" onclick="setLang('en')">EN</span>
-</div>
-
-<button class="nav-arrow nav-prev" onclick="go(-1)">‹</button>
-<button class="nav-arrow nav-next" onclick="go(1)">›</button>
-
-<div class="dots" id="dots"></div>
-
-<div class="foot">
-  <span data-i18n="copyright">© 2026 AURA SONIC OFFICIAL GROUP. Tüm hakları saklıdır.</span>
-  <div class="foot-social">
-    <a href="https://instagram.com/aurasonic.official" title="Instagram">◉</a>
-    <a href="https://wa.me/447882747808" title="WhatsApp">✆</a>
-    <a href="mailto:info@aurasonicofficial.co.uk" title="E-posta">✉</a>
-  </div>
-  <div class="foot-legal">
-    <a href="hakkimizda.html" data-i18n="about">Hakkımızda</a><span>·</span>
-    <a href="iletisim.html" data-i18n="contact">İletişim</a>
-  </div>
-</div>
-
-<!-- SOL MENÜ -->
-<div class="drawer-overlay" id="overlay"></div>
-<aside class="drawer" id="drawer">
-  <nav>
-    <a href="index.html" data-i18n="m_home">Ana Sayfa</a><a href="magaza.html" data-i18n="m_shop">Mağaza</a>
-    <a href="hakkimizda.html" data-i18n="m_about">Hakkımızda</a>
-    <a href="sanatcilar.html" data-i18n="m_artists">Sanatçılarımız</a>
-    <a href="vizyon.html" data-i18n="m_vision">Vizyonumuz</a>
-    <a href="radyo.html" data-i18n="m_radio">Radyo</a><a href="sanatcilar-icin.html" data-i18n="m_forartists">Sanatçılar İçin</a>
-    <a href="telif.html" data-i18n="m_rights">Telif</a><a href="mektup.html" data-i18n="m_letter">Mektup</a><a href="iletisim.html" data-i18n="m_contact">İletişim</a>
+<header class="ust">
+  <a class="logo" href="./" aria-label="Aura Sonic Official"><img src="assets/vip/logo.png" width="573" height="236" alt="Aura Sonic Official"></a>
+  <nav class="menu" id="menu" aria-label="Ana menü">
+    <a href="sanatcilar" data-en="Artists">Sanatçılarımız</a>
+    <a href="./#klipler" data-en="Videos">Klipler</a>
+    <a href="radyo" data-en="Radio">Radyo</a>
+    <a href="hakkimizda" data-en="About">Hakkımızda</a>
+    <a href="vizyon" data-en="Vision">Vizyonumuz</a>
+    <a href="sanatcilar-icin" data-en="For artists">Sanatçılar için</a>
+    <a href="telif" data-en="Copyright">Telif</a>
+    <a href="magaza" data-en="Store">Mağaza</a>
+    <a href="iletisim" data-en="Contact">İletişim</a>
   </nav>
-  <div class="drawer-foot">
-    <div class="badge" data-i18n="badge">BAĞIMSIZ<br>MÜZİK ŞİRKETİ</div>
-    <div class="c">AURA SONIC OFFICIAL GROUP<br>London · İzmir</div>
+  <div class="dil" role="group" aria-label="Dil / Language">
+    <button type="button" data-dil="tr">TR</button><button type="button" data-dil="en">EN</button>
   </div>
-</aside>
+  <button class="mdugme" type="button" aria-expanded="false" aria-controls="menu" data-en="Menu">Menü</button>
+</header>
 
-<script>
-const ARTISTS = [
-  {n:"Aşkın Öztürk", g:{tr:"Emotional Pop-Rock · Söz-Müzik",en:"Emotional Pop-Rock · Singer-Songwriter"}, img:"askin-ozturk", pos:"57% 26%"},
-  {n:"Kael Voss", g:{tr:"Cinematic Story Rock",en:"Cinematic Story Rock"}, img:"kael-voss", pos:"50% 30%"},
-  {n:"Vael Cross", g:{tr:"Dark Cinematic Rock",en:"Dark Cinematic Rock"}, img:"vael-cross", pos:"48% 26%"},
-  {n:"Maria Mel", g:{tr:"Emotional Soul-Pop",en:"Emotional Soul-Pop"}, img:"maria-mel", pos:"48% 16%"},
-  {n:"Lyra Sage", g:{tr:"Spanish Latin Pop",en:"Spanish Latin Pop"}, img:"lyra-sage", pos:"58% 16%"},
-  {n:"Lara", g:{tr:"Global Summer Pop",en:"Global Summer Pop"}, img:"lara", pos:"47% 20%"},
-  {n:"Jaxen Moon", g:{tr:"Americana · Folk-Rock",en:"Americana · Folk-Rock"}, img:"jaxen-moon", pos:"48% 30%"},
-  {n:"İrem Sezin", g:{tr:"Dramatic Female Rock",en:"Dramatic Female Rock"}, img:"irem-sezin", pos:"47% 18%"},
-  {n:"Naxo Veyra", g:{tr:"Latin Urbano · Reggaeton",en:"Latin Urbano · Reggaeton"}, img:"naxo-veyra", pos:"50% 16%"},
-  {n:"Chris Marlo", g:{tr:"Modern Dance Pop",en:"Modern Dance Pop"}, img:"chris-marlo", pos:"50% 20%"},
-  {n:"Neil Daren", g:{tr:"Modern Arena Rock",en:"Modern Arena Rock"}, img:"neil-daren", pos:"50% 0%"},
-  {n:"Chronos", g:{tr:"Rock · Grup",en:"Rock · Band"}, img:"chronos", pos:"center 40%"},
-  {n:"Esin Banu", g:{tr:"Prodüktör Sanatçı",en:"Producer & Artist"}, img:"esin-banu", pos:"50% 32%"}
-];
+<main>
+<section class="kahraman" id="kahraman">
+  <div class="yer" id="yuzyer"><img class="yedek" src="assets/vip/yuz/askin-ozturk.jpg" alt="" width="856" height="900"></div>
+  <h1 class="unvan" data-en="Aura Sonic Official<br>Independent music company, London and İzmir">Aura Sonic Official<br>Bağımsız müzik şirketi, Londra ve İzmir</h1>
+  <div class="kimlik" id="kimlik" aria-live="off">
+    <p class="isim"><a id="isim" href="artist?a=askin-ozturk">Aşkın Öztürk</a></p>
+    <p class="tur" id="tur">Kurucu, emotional pop-rock</p>
+    <p class="eylem"><a class="dugme" id="tani" href="artist?a=askin-ozturk" data-en="Meet the artist">Sanatçıyı tanı</a><button class="dugme cizgi" type="button" id="dinle"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><span id="dinlead">Geceye Yazdım Seni</span></button></p>
+  </div>
+  <nav class="fihrist" aria-label="Sanatçılar">
+    <button type="button" id="once" aria-label="Önceki sanatçı"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <ol id="fihrist">
+      <li><a href="artist?a=askin-ozturk" data-yuz="askin-ozturk" data-en-tur="Founder, emotional pop-rock" data-tr-tur="Kurucu, emotional pop-rock">Aşkın Öztürk</a></li>
+      <li><a href="artist?a=kael-voss" data-yuz="kael-voss" data-en-tur="Cinematic story rock" data-tr-tur="Cinematic story rock">Kael Voss</a></li>
+      <li><a href="artist?a=vael-cross" data-yuz="vael-cross" data-en-tur="Dark cinematic rock" data-tr-tur="Dark cinematic rock">Vael Cross</a></li>
+      <li><a href="artist?a=maria-mel" data-yuz="maria-mel" data-en-tur="Emotional soul-pop" data-tr-tur="Emotional soul-pop">Maria Mel</a></li>
+      <li><a href="artist?a=lyra-sage" data-yuz="lyra-sage" data-en-tur="Spanish Latin pop" data-tr-tur="İspanyolca Latin pop">Lyra Sage</a></li>
+      <li><a href="artist?a=lara" data-yuz="lara" data-en-tur="Global summer pop" data-tr-tur="Global summer pop">Lara</a></li>
+      <li><a href="artist?a=jaxen-moon" data-yuz="jaxen-moon" data-en-tur="Americana and folk-rock" data-tr-tur="Americana ve folk-rock">Jaxen Moon</a></li>
+      <li><a href="artist?a=irem-sezin" data-yuz="irem-sezin" data-en-tur="Dramatic female rock" data-tr-tur="Dramatic female rock">İrem Sezin</a></li>
+      <li><a href="artist?a=naxo-veyra" data-yuz="naxo-veyra" data-en-tur="Latin urbano and reggaeton" data-tr-tur="Latin urbano ve reggaeton">Naxo Veyra</a></li>
+      <li><a href="artist?a=chris-marlo" data-yuz="chris-marlo" data-en-tur="Modern dance pop" data-tr-tur="Modern dance pop">Chris Marlo</a></li>
+      <li><a href="artist?a=neil-daren" data-yuz="neil-daren" data-en-tur="Modern arena rock" data-tr-tur="Modern arena rock">Neil Daren</a></li>
+      <li><a href="artist?a=chronos" data-yuz="chronos" data-en-tur="Rock band" data-tr-tur="Rock grubu">Chronos</a></li>
+      <li><a href="artist?a=esin-banu" data-yuz="esin-banu" data-en-tur="Producer and artist" data-tr-tur="Prodüktör ve sanatçı">Esin Banu</a></li>
+    </ol>
+    <button type="button" id="sonra" aria-label="Sonraki sanatçı"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </nav>
+</section>
 
-const I18N = {
-  tr:{wm:"Aura Sonic Official",copyright:"© 2026 AURA SONIC OFFICIAL GROUP. Tüm hakları saklıdır.",about:"Hakkımızda",contact:"İletişim",m_shop:"Mağaza",m_home:"Ana Sayfa",m_about:"Hakkımızda",m_artists:"Sanatçılarımız",m_vision:"Vizyonumuz",m_radio:"Radyo",m_forartists:"Sanatçılar İçin",m_rights:"Telif",m_letter:"Mektup",m_contact:"İletişim",badge:"BAĞIMSIZ<br>MÜZİK ŞİRKETİ"},
-  en:{wm:"Aura Sonic Official",copyright:"© 2026 AURA SONIC OFFICIAL GROUP. All rights reserved.",about:"About",contact:"Contact",m_shop:"Store",m_home:"Home",m_about:"About",m_artists:"Our Artists",m_vision:"Our Vision",m_radio:"Radio",m_forartists:"For Artists",m_rights:"Copyright",m_letter:"Newsletter",m_contact:"Contact",badge:"INDEPENDENT<br>MUSIC COMPANY"}
-};
-let lang = localStorage.getItem('asLang') || 'tr';
+<section class="cikis" id="yeni">
+  <img class="film" src="https://i.ytimg.com/vi/yT1EObSb5vA/maxres2.jpg" width="1280" height="720" alt="" loading="lazy">
+  <div class="kunye">
+    <h2><span data-en="New release">Yeni çıktı</span> Gönül Yarası</h2>
+    <p class="kim">Aşkın Öztürk</p>
+    <p class="gun" data-en="Official video, 20 December 2026">Resmî klip, 20 Aralık 2026</p>
+    <p class="eylem"><a class="dugme" href="https://www.youtube.com/watch?v=yT1EObSb5vA" data-klip="yT1EObSb5vA" target="_blank" rel="noopener" data-en="Watch the video">Klibi izle</a><a class="dugme cizgi" href="artist?a=askin-ozturk" data-en="Meet the artist">Sanatçıyı tanı</a></p>
+  </div>
+</section>
 
-function setLang(l){
-  lang = l; localStorage.setItem('asLang',l);
-  document.documentElement.lang = l;
-  document.querySelectorAll('[data-i18n]').forEach(el=>{ if(I18N[l][el.dataset.i18n]) el.innerHTML = I18N[l][el.dataset.i18n]; });
-  document.querySelectorAll('.lang-btn span').forEach(s=>s.classList.toggle('on', s.dataset.lang===l));
-  document.querySelectorAll('.slide-genre').forEach((el,i)=>{ el.textContent = ARTISTS[i].g[l]; });
-}
+<section class="bolum" id="klipler">
+  <div class="bas"><h2 data-en="Official videos">Resmî klipler</h2><a class="bag" href="https://www.youtube.com/@AuraSonicOfficialMusic/videos" target="_blank" rel="noopener" data-en="Our YouTube channel">YouTube kanalımız</a></div>
+  <div class="duvar">
+    <a class="klip iri" href="https://www.youtube.com/watch?v=i8CfXALY0Ig" data-klip="i8CfXALY0Ig" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/i8CfXALY0Ig/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Beni Böyle Sevme</b><span class="kim">Maria Mel, Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=L4A1RVI_3Cs" data-klip="L4A1RVI_3Cs" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/L4A1RVI_3Cs/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>No Saints Tonight</b><span class="kim">Vael Cross</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=uNWv42zZcFg" data-klip="uNWv42zZcFg" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/uNWv42zZcFg/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Fuego Lento</b><span class="kim">Lyra Sage</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=CbAgbqaxGNA" data-klip="CbAgbqaxGNA" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/CbAgbqaxGNA/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Shake the Light</b><span class="kim">Chris Marlo</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=iDCwf9v9t6s" data-klip="iDCwf9v9t6s" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/iDCwf9v9t6s/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Rompe La Noche</b><span class="kim">Naxo Veyra</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=FfFWbMku2fw" data-klip="FfFWbMku2fw" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/FfFWbMku2fw/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Kül Olsun</b><span class="kim">Lara</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=Q4o6EbAs3mQ" data-klip="Q4o6EbAs3mQ" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/Q4o6EbAs3mQ/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Tennessee to Tokyo</b><span class="kim">Kael Voss</span></a>
+    <a class="klip iri" href="https://www.youtube.com/watch?v=Xj-onQZ0xYM" data-klip="Xj-onQZ0xYM" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/Xj-onQZ0xYM/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>The Chronos</b><span class="kim">Chronos</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=hztnFfyCF4I" data-klip="hztnFfyCF4I" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/hztnFfyCF4I/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Yıldızlarda Parlıyor</b><span class="kim">İrem Sezin</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=wD9qDzyo3Fs" data-klip="wD9qDzyo3Fs" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/wD9qDzyo3Fs/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Yine Gece</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=pRYzt0JDnss" data-klip="pRYzt0JDnss" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/pRYzt0JDnss/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>The Man Who Stayed</b><span class="kim">Neil Daren</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=7vOrp79o2Mk" data-klip="7vOrp79o2Mk" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/7vOrp79o2Mk/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>No Me Llames</b><span class="kim">Lyra Sage</span></a>
+  </div>
+  <div class="duvar gerisi" id="gerisi" hidden>
+    <a class="klip" href="https://www.youtube.com/watch?v=qvv_Y9MEj9c" data-klip="qvv_Y9MEj9c" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/qvv_Y9MEj9c/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Çoktan</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=kJP5cFNvy2M" data-klip="kJP5cFNvy2M" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/kJP5cFNvy2M/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Haraç</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=RCj5Xhqk2tw" data-klip="RCj5Xhqk2tw" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/RCj5Xhqk2tw/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Ghost Lane</b><span class="kim">Kael Voss</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=o8uyXKBW4dU" data-klip="o8uyXKBW4dU" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/o8uyXKBW4dU/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Bite the Light</b><span class="kim">Vael Cross</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=hNpApknT6VY" data-klip="hNpApknT6VY" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/hNpApknT6VY/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Geceye Yazdım Seni</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=6onqqeVyQ2I" data-klip="6onqqeVyQ2I" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/6onqqeVyQ2I/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Let Me Move</b><span class="kim">Chris Marlo</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=G1a8t6zzBl8" data-klip="G1a8t6zzBl8" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/G1a8t6zzBl8/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Ölmekten Vazgeçtim</b><span class="kim">İrem Sezin</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=qAIMc6phhvM" data-klip="qAIMc6phhvM" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/qAIMc6phhvM/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>¿Para Quién Me Guardaste?</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=piLaUep0kWg" data-klip="piLaUep0kWg" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/piLaUep0kWg/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>We Were Born to Rise</b><span class="kim">Neil Daren</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=qVF1imnyzic" data-klip="qVF1imnyzic" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/qVF1imnyzic/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Beneath the Crown</b><span class="kim">Chronos</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=fC4EoUWn_dQ" data-klip="fC4EoUWn_dQ" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/fC4EoUWn_dQ/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Si Te Vas</b><span class="kim">Lyra Sage</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=gD7Symtqsi0" data-klip="gD7Symtqsi0" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/gD7Symtqsi0/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Cry of Our Love</b><span class="kim">Kael Voss</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=clAZH-qHV48" data-klip="clAZH-qHV48" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/clAZH-qHV48/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Riot Heart</b><span class="kim">Vael Cross</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=wBX-41q4Ark" data-klip="wBX-41q4Ark" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/wBX-41q4Ark/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Gönül Borcu</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=S1pncUZ9J_k" data-klip="S1pncUZ9J_k" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/S1pncUZ9J_k/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Kanatlarım Nerede?</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=0O-3-tdUOG0" data-klip="0O-3-tdUOG0" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/0O-3-tdUOG0/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Bir Yardımı Çok Gördünüz</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=-0epjvpPln8" data-klip="-0epjvpPln8" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/-0epjvpPln8/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>No Puedo Decirte “Que Te Vaya Bien”</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=IuQTxlEP640" data-klip="IuQTxlEP640" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/IuQTxlEP640/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Don't Love Me Like This</b><span class="kim">İrem Sezin</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=WBjLbVu9hNE" data-klip="WBjLbVu9hNE" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/WBjLbVu9hNE/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Canın Sağ Olsun Diyemem</b><span class="kim">Aşkın Öztürk</span></a>
+    <a class="klip" href="https://www.youtube.com/watch?v=QfcIWJRFiA4" data-klip="QfcIWJRFiA4" target="_blank" rel="noopener"><span class="kare"><img src="https://i.ytimg.com/vi/QfcIWJRFiA4/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"></span><b>Kayıtlı Numara</b><span class="kim">Aşkın Öztürk</span></a>
+  </div>
+  <p class="hepsi"><button class="dugme cizgi" type="button" id="hepsi" aria-expanded="false" aria-controls="gerisi" data-en="Show all videos">Bütün klipleri göster</button></p>
+</section>
 
-const stage = document.getElementById('stage'), dots = document.getElementById('dots');
-ARTISTS.forEach((a,i)=>{
-  const s = document.createElement('div');
-  s.className = 'slide' + (i===0?' active':'');
-  s.innerHTML = `<img src="images/artists/${a.img}.jpg?v=4" alt="${a.n}" loading="${i<2?'eager':'lazy'}" style="object-position:${a.pos}">
-    <a class="slide-name" href="artist.html?a=${a.img}" style="display:block;text-decoration:none">${a.n}</a>
-    <div class="slide-genre">${a.g[lang]}</div>`;
-  stage.appendChild(s);
-  const d = document.createElement('div');
-  d.className = 'dot' + (i===0?' on':''); d.onclick=()=>show(i); dots.appendChild(d);
-});
+<section class="bolum" id="kadro">
+  <div class="bas"><h2 data-en="Our artists">Sanatçılarımız</h2><a class="bag" href="sanatcilar" data-en="All artists">Bütün sanatçılar</a></div>
+  <div class="kurucu">
+    <a class="buyuk" href="artist?a=askin-ozturk"><img src="images/artists/askin-ozturk.jpg?v=4" alt="Aşkın Öztürk" loading="lazy" style="object-position:60% 30%"><span class="ad">Aşkın Öztürk</span><span class="soz" data-en="Founder and creative force of Aura Sonic Official. A singer-songwriter who tells real-life stories with cinematic emotion, in Turkish and English.">Aura Sonic Official'ın kurucusu ve yaratıcı gücü. Gerçek hayat hikâyelerini Türkçe ve İngilizce, sinematik bir duyguyla anlatan söz-müzik sanatçısı.</span></a>
+    <a class="buyuk" href="artist?a=esin-banu"><img src="images/artists/esin-banu.jpg?v=4" alt="Esin Banu" loading="lazy" style="object-position:46% 30%"><span class="ad">Esin Banu</span><span class="soz" data-en="The studio force behind Aura Sonic. A producer and artist uniting production, sound and the vision behind the scenes.">Aura Sonic'in stüdyo gücü. Prodüksiyonu, sesi ve sahne arkasındaki vizyonu bir araya getiren prodüktör ve sanatçı.</span></a>
+  </div>
+  <div class="kisiler">
+    <a class="kisi" href="artist?a=kael-voss"><img src="images/artists/kael-voss.jpg?v=4" alt="Kael Voss" loading="lazy" style="object-position:50% 30%"><span class="ad">Kael Voss</span><span class="tur" data-en="Cinematic story rock">Cinematic story rock</span></a>
+    <a class="kisi" href="artist?a=vael-cross"><img src="images/artists/vael-cross.jpg?v=4" alt="Vael Cross" loading="lazy" style="object-position:48% 26%"><span class="ad">Vael Cross</span><span class="tur" data-en="Dark cinematic rock">Dark cinematic rock</span></a>
+    <a class="kisi" href="artist?a=maria-mel"><img src="images/artists/maria-mel.jpg?v=4" alt="Maria Mel" loading="lazy" style="object-position:48% 16%"><span class="ad">Maria Mel</span><span class="tur" data-en="Emotional soul-pop">Emotional soul-pop</span></a>
+    <a class="kisi" href="artist?a=lyra-sage"><img src="images/artists/lyra-sage.jpg?v=4" alt="Lyra Sage" loading="lazy" style="object-position:58% 16%"><span class="ad">Lyra Sage</span><span class="tur" data-en="Spanish Latin pop">İspanyolca Latin pop</span></a>
+    <a class="kisi" href="artist?a=lara"><img src="images/artists/lara.jpg?v=4" alt="Lara" loading="lazy" style="object-position:47% 20%"><span class="ad">Lara</span><span class="tur" data-en="Global summer pop">Global summer pop</span></a>
+    <a class="kisi" href="artist?a=jaxen-moon"><img src="images/artists/jaxen-moon.jpg?v=4" alt="Jaxen Moon" loading="lazy" style="object-position:48% 30%"><span class="ad">Jaxen Moon</span><span class="tur" data-en="Americana and folk-rock">Americana ve folk-rock</span></a>
+    <a class="kisi" href="artist?a=irem-sezin"><img src="images/artists/irem-sezin.jpg?v=4" alt="İrem Sezin" loading="lazy" style="object-position:47% 18%"><span class="ad">İrem Sezin</span><span class="tur" data-en="Dramatic female rock">Dramatic female rock</span></a>
+    <a class="kisi" href="artist?a=naxo-veyra"><img src="images/artists/naxo-veyra.jpg?v=4" alt="Naxo Veyra" loading="lazy" style="object-position:50% 16%"><span class="ad">Naxo Veyra</span><span class="tur" data-en="Latin urbano and reggaeton">Latin urbano ve reggaeton</span></a>
+    <a class="kisi" href="artist?a=chris-marlo"><img src="images/artists/chris-marlo.jpg?v=4" alt="Chris Marlo" loading="lazy" style="object-position:50% 20%"><span class="ad">Chris Marlo</span><span class="tur" data-en="Modern dance pop">Modern dance pop</span></a>
+    <a class="kisi" href="artist?a=neil-daren"><img src="images/artists/neil-daren.jpg?v=4" alt="Neil Daren" loading="lazy" style="object-position:50% 0%"><span class="ad">Neil Daren</span><span class="tur" data-en="Modern arena rock">Modern arena rock</span></a>
+    <a class="kisi" href="artist?a=chronos"><img src="images/artists/chronos.jpg?v=4" alt="Chronos" loading="lazy" style="object-position:center 40%"><span class="ad">Chronos</span><span class="tur" data-en="Rock band">Rock grubu</span></a>
+    <a class="kisi davet" href="sanatcilar-icin"><span class="ad" data-en="Your name here">Burada senin adın olsun</span><span class="tur" data-en="Send us your demo">Demonu bize gönder</span></a>
+  </div>
+</section>
 
-let cur=0,timer;
-const slides=document.querySelectorAll('.slide'), allDots=document.querySelectorAll('.dot');
-function show(i){slides[cur].classList.remove('active');allDots[cur].classList.remove('on');cur=(i+ARTISTS.length)%ARTISTS.length;slides[cur].classList.add('active');allDots[cur].classList.add('on');restart();}
-function go(d){show(cur+d);}
-function restart(){clearInterval(timer);timer=setInterval(()=>go(1),6000);}
-restart();
-document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+<section class="bolum muzik" id="muzik">
+  <div class="yer" data-sekil="dalga"></div>
+  <div class="bas"><h2 data-en="From the catalogue">Katalogdan</h2></div>
+  <ol class="parcalar">
+      <li><button type="button" data-ses="askin_gece" data-ad="Geceye Yazdım Seni" data-kim="Aşkın Öztürk"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Geceye Yazdım Seni</b><span>Aşkın Öztürk</span></button></li>
+      <li><button type="button" data-ses="kael_other" data-ad="The Other Side" data-kim="Kael Voss"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>The Other Side</b><span>Kael Voss</span></button></li>
+      <li><button type="button" data-ses="cry" data-ad="I Won't Cry Anymore" data-kim="Maria Mel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>I Won't Cry Anymore</b><span>Maria Mel</span></button></li>
+      <li><button type="button" data-ses="tide" data-ad="Stay Until the Tide" data-kim="Jaxen Moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Stay Until the Tide</b><span>Jaxen Moon</span></button></li>
+      <li><button type="button" data-ses="askin_ragmen" data-ad="Bana Rağmen" data-kim="Aşkın Öztürk"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Bana Rağmen</b><span>Aşkın Öztürk</span></button></li>
+      <li><button type="button" data-ses="kael_born" data-ad="Born to Burn" data-kim="Kael Voss"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Born to Burn</b><span>Kael Voss</span></button></li>
+      <li><button type="button" data-ses="maria_midnight" data-ad="After Midnight" data-kim="Maria Mel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>After Midnight</b><span>Maria Mel</span></button></li>
+      <li><button type="button" data-ses="jaxen_wild" data-ad="Wild Thing, Slow Fire" data-kim="Jaxen Moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Wild Thing, Slow Fire</b><span>Jaxen Moon</span></button></li>
+      <li><button type="button" data-ses="askin_neon" data-ad="Neon Altında" data-kim="Aşkın Öztürk"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Neon Altında</b><span>Aşkın Öztürk</span></button></li>
+      <li><button type="button" data-ses="echo" data-ad="Echo of You" data-kim="Kael Voss"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Echo of You</b><span>Kael Voss</span></button></li>
+      <li><button type="button" data-ses="maria_queen" data-ad="Queen of the Ashes" data-kim="Maria Mel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>Queen of the Ashes</b><span>Maria Mel</span></button></li>
+      <li><button type="button" data-ses="jaxen_nomap" data-ad="No Map for the Night" data-kim="Jaxen Moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><b>No Map for the Night</b><span>Jaxen Moon</span></button></li>
+  </ol>
+</section>
 
-// menu
-const drawer=document.getElementById('drawer'),overlay=document.getElementById('overlay');
-document.getElementById('menuBtn').onclick=()=>{drawer.classList.add('open');overlay.classList.add('open');document.body.classList.add('menu-open')};
-overlay.onclick=()=>{drawer.classList.remove('open');overlay.classList.remove('open');document.body.classList.remove('menu-open')};
+<section class="sayilar" aria-label="Aura Sonic">
+  <p><b>57</b><span data-en="artists">sanatçı</span></p>
+  <p><b data-en="2,415">2.415</b><span data-en="registered works">tescilli eser</span></p>
+  <p><b>4</b><span data-en="live radios, 24/7">canlı radyo, 7/24</span></p>
+  <p><b>150+</b><span data-en="digital platforms">dijital platform</span></p>
+</section>
 
-setLang(lang);
-</script>
+<section class="bolum cift" id="ev">
+  <div class="metin">
+    <h2 data-en="An independent music company working from London and İzmir, representing visionary artists.">Vizyoner sanatçıları temsil eden, Londra ve İzmir'de çalışan bağımsız bir müzik şirketi.</h2>
+    <p data-en="Aura Sonic Official is an independent record label dedicated to representing visionary artists across a wide range of genres, from atmospheric rock and soul pop to Turkish folk music and multilingual pop.">Aura Sonic Official, atmosferik rock'tan soul pop'a, Türk halk müziğinden çok dilli pop'a kadar çeşitli türlerde vizyoner sanatçıları temsil etmeye adanmış bağımsız bir plak şirketidir.</p>
+    <p data-en="We believe in authentic storytelling through music. Each artist on our roster brings their own voice to the world stage, and our works reach listeners on our 24/7 live radios and digital platforms.">Müzik aracılığıyla otantik hikâye anlatımına inanıyoruz. Kadromuzdaki her sanatçı dünya sahnesine kendi sesini getiriyor; eserlerimiz 7/24 canlı radyolarımızda ve dijital platformlarda dinleyiciyle buluşuyor.</p>
+    <p data-en="Founded in 2026, our company is home to both established voices and rising talents, united by a shared commitment to artistic integrity.">2026 yılında kurulan şirketimiz, sanatsal bütünlüğe ortak bağlılıkla hem yerleşik seslere hem de yükselen yeteneklere ev sahipliği yapıyor.</p>
+    <a class="bag" href="hakkimizda" data-en="More about us">Hakkımızda</a>
+  </div>
+  <div class="yapiskan"><div class="yer" data-sekil="kuleler"></div>
+    <div class="saatler"><p><b data-saat="Europe/London">--:--</b><span data-en="London">Londra</span></p><p><b data-saat="Europe/Istanbul">--:--</b><span>İzmir</span></p></div>
+  </div>
+</section>
+
+<section class="bolum arka" id="arka">
+  <div class="bas"><h2 data-en="Behind the scenes">Kamera arkası</h2></div>
+  <div class="serit" tabindex="0" role="region" aria-label="Kamera arkası">
+    <figure><img src="images/artists/gallery/chronos-7.jpg" alt="Chronos ekibi Londra, Piccadilly Circus&#39;ta" loading="lazy"><figcaption data-en="The Chronos crew at Piccadilly Circus, London">Chronos ekibi Londra, Piccadilly Circus&#39;ta</figcaption></figure>
+    <figure><img src="images/artists/gallery/jaxen-moon-2.jpg" alt="Jaxen Moon çekiminde" loading="lazy"><figcaption data-en="On set with Jaxen Moon">Jaxen Moon çekiminde</figcaption></figure>
+    <figure><img src="images/artists/gallery/maria-mel-2.jpg" alt="Maria Mel klip setinde" loading="lazy"><figcaption data-en="Maria Mel on a video set">Maria Mel klip setinde</figcaption></figure>
+    <figure><img src="images/artists/gallery/chronos-6.jpg" alt="Konser gecesi, bütün ekip bir arada" loading="lazy"><figcaption data-en="The whole crew on a concert night">Konser gecesi, bütün ekip bir arada</figcaption></figure>
+    <figure><img src="images/artists/gallery/irem-sezin-2.jpg" alt="İrem Sezin kameranın karşısında" loading="lazy"><figcaption data-en="İrem Sezin in front of the camera">İrem Sezin kameranın karşısında</figcaption></figure>
+    <figure><img src="images/artists/gallery/kael-voss-3.jpg" alt="Kael Voss kurgu masasında" loading="lazy"><figcaption data-en="Kael Voss in the edit">Kael Voss kurgu masasında</figcaption></figure>
+    <figure><img src="images/artists/gallery/lara-3.jpg" alt="Lara sahne öncesi" loading="lazy"><figcaption data-en="Lara before the show">Lara sahne öncesi</figcaption></figure>
+    <figure><img src="images/artists/gallery/chronos-3.jpg" alt="Chronos stüdyoda" loading="lazy"><figcaption data-en="Chronos in the studio">Chronos stüdyoda</figcaption></figure>
+    <figure><img src="images/artists/gallery/irem-sezin-3.jpg" alt="Gece çekimi" loading="lazy"><figcaption data-en="Night shoot">Gece çekimi</figcaption></figure>
+    <figure><img src="images/artists/gallery/lyra-sage-2.jpg" alt="Lyra Sage klip setinde" loading="lazy"><figcaption data-en="Lyra Sage on a video set">Lyra Sage klip setinde</figcaption></figure>
+  </div>
+</section>
+
+<section class="bolum" id="vizyon">
+  <div class="yer" data-sekil="irem-sezin"></div>
+  <h2 class="genis" data-en="Music is a universal language. We exist to carry it to the world in its purest form.">Müzik evrensel bir dildir. Onu en saf haliyle dünyaya taşımak için varız.</h2>
+  <p class="giris" data-en="Standing by an artist means releasing their music, protecting their vision, defending their rights and growing their career. Aura Sonic Official was founded on this belief.">Bir sanatçının yanında olmak, müziğini yayınlamanın yanında vizyonunu korumak, hakkını savunmak ve kariyerini büyütmektir. Aura Sonic Official bu anlayışla kuruldu.</p>
+  <dl class="degerler">
+    <div><dt data-en="Artist first">Sanatçı önceliği</dt><dd data-en="Every decision is made for the artist's benefit.">Her karar sanatçının yararına alınır.</dd></div>
+    <div><dt data-en="Rights protection">Hak koruması</dt><dd data-en="Our artist's ownership and rights are always protected.">Sanatçımızın eser sahipliği ve hakları her zaman korunur.</dd></div>
+    <div><dt data-en="Global reach">Global erişim</dt><dd data-en="Listeners in every corner of the world, on 150+ platforms.">150'den fazla platformda, dünyanın her köşesindeki dinleyiciye.</dd></div>
+    <div><dt data-en="Transparent growth">Şeffaf büyüme</dt><dd data-en="Open communication, an honest process, a lasting career.">Açık iletişim, dürüst süreç, sürdürülebilir kariyer.</dd></div>
+  </dl>
+  <a class="bag" href="vizyon" data-en="Our vision">Vizyonumuz</a>
+</section>
+
+<section class="bolum cift ters" id="radyo">
+  <div class="yapiskan"><div class="yer" data-sekil="yayin"></div></div>
+  <div class="metin">
+    <h2 data-en="Four radios, on air day and night">Dört radyo, gece gündüz yayında</h2>
+    <div class="yayinlar" id="yayinlar"><a href="https://www.youtube.com/channel/UCS59J8baS5L0ZgsQilf6nAA/streams"><strong>Global Hits Radio</strong></a><a href="https://www.youtube.com/channel/UCS59J8baS5L0ZgsQilf6nAA/streams"><strong>Türkçe Hits Radyo</strong></a><a href="https://www.youtube.com/channel/UCS59J8baS5L0ZgsQilf6nAA/streams"><strong>Latino Radio</strong></a><a href="https://www.youtube.com/channel/UCS59J8baS5L0ZgsQilf6nAA/streams"><strong>Sitemhane Radyo</strong></a></div>
+    <a class="bag" href="radyo" data-en="About the radios">Radyolar ve yayın bilgileri</a>
+  </div>
+</section>
+
+<section class="bolum cift" id="icin">
+  <div class="metin">
+    <h2 data-en="You have the music. Let's build the rest together.">Müziğin var. Gerisini birlikte kuralım.</h2>
+    <dl class="degerler tek">
+      <div><dt data-en="Production">Üretim ve prodüksiyon</dt><dd data-en="Full production support, from the studio to the final master.">Stüdyodan mix ve mastering'e kadar tam prodüksiyon desteği.</dd></div>
+      <div><dt data-en="Global distribution">Global dağıtım</dt><dd data-en="Release on Spotify, Apple Music, Amazon and 150+ platforms.">Spotify, Apple Music, Amazon ve 150'den fazla platforma yayın.</dd></div>
+      <div><dt data-en="Rights and copyright">Telif ve haklar</dt><dd data-en="Your work's ownership and rights are always protected.">Eserinin sahipliği ve hakları her zaman korunur.</dd></div>
+      <div><dt data-en="Promotion and growth">Tanıtım ve büyüme</dt><dd data-en="Playlists, social media and digital campaigns.">Playlist, sosyal medya ve dijital kampanyalar.</dd></div>
+    </dl>
+    <p class="eylem"><a class="dugme" href="mailto:info@aurasonicofficial.co.uk?subject=Sanat%C3%A7%C4%B1%20Ba%C5%9Fvurusu" data-en="Send your application">Başvuru gönder</a><a class="dugme cizgi" href="sanatcilar-icin" data-en="How we work">Nasıl çalışıyoruz</a></p>
+  </div>
+  <div class="yapiskan"><div class="yer" data-sekil="mikrofon"></div></div>
+</section>
+
+<section class="bolum cift ters" id="telif">
+  <div class="yapiskan"><div class="yer" data-sekil="parmak"></div></div>
+  <div class="metin">
+    <h2 data-en="2,415 works, each with its own fingerprint">2.415 eser, her birinin ayrı parmak izi</h2>
+    <p data-en="The lyrics, composition, production and artwork of every work we release belong to us. All rights are held by Aşkın Öztürk and Esin Banu Öztürk.">Yayınladığımız her eserin sözü, bestesi, prodüksiyonu ve görseli bize aittir. Bütün mali ve manevi haklar Aşkın Öztürk ve Esin Banu Öztürk'e aittir.</p>
+    <p data-en="The SHA-256 fingerprints of the audio files in our catalogue were gathered in one list, and that list was stamped into Bitcoin block 971,245 on 13 October 2026. Anyone can verify the record.">Katalogdaki ses dosyalarının SHA-256 parmak izleri tek bir listede toplandı ve bu liste 13 Ekim 2026'da Bitcoin'in 971.245 numaralı bloğuna damgalandı. Kaydı isteyen herkes kendisi doğrulayabilir.</p>
+    <a class="bag" href="telif" data-en="Check the proof">Kanıtı incele</a>
+  </div>
+</section>
+
+<section class="bolum" id="magaza">
+  <div class="bas"><h2 data-en="Store">Mağaza</h2><a class="bag" href="magaza" data-en="Visit the store">Mağazanın tamamı</a></div>
+  <div class="urunler">
+    <a href="https://aura-sonic-official-shop.fourthwall.com" target="_blank" rel="noopener"><img src="magaza-store.jpg" alt="Aura Sonic Store" loading="lazy"><b>Aura Sonic Store</b><span data-en="T-shirts, hoodies, caps, mugs and canvas prints, shipped worldwide">Tişört, kapüşonlu, şapka, kupa ve kanvas, dünya çapında kargo</span></a>
+    <a href="https://elasticstage.com/askin-ozturk/releases/geceye-yazdim-seni-album" target="_blank" rel="noopener"><img src="geceye-yazdim-seni.jpg" alt="Geceye Yazdım Seni" loading="lazy"><b>Geceye Yazdım Seni</b><span data-en="Aşkın Öztürk, 12-inch vinyl album with booklet, nine songs">Aşkın Öztürk, 12 inç plak ve kitapçık, dokuz şarkı</span></a>
+    <a href="https://elasticstage.com/askin-ozturk/releases/until-the-wires-glow-singleep" target="_blank" rel="noopener"><img src="until-the-wires-glow.jpg" alt="Until the Wires Glow" loading="lazy"><b>Until the Wires Glow</b><span data-en="THE ASKIN, 12-inch vinyl EP, four songs">THE ASKIN, 12 inç plakta EP, dört şarkı</span></a>
+  </div>
+</section>
+
+<section class="bolum son" id="iletisim">
+  <div class="yer" data-sekil="logo"></div>
+  <div class="ofisler">
+    <div><h3>Londra</h3><p>AURA SONIC OFFICIAL GROUP<br><a href="https://wa.me/447882747808" target="_blank" rel="noopener">WhatsApp +44 7882 747808</a></p></div>
+    <div><h3>İzmir</h3><p>İsmetpaşa Mah. Burmalıçeşme Sk. No: 90/A<br><a href="tel:+905320606612">+90 532 060 6612</a></p></div>
+    <div><h3 data-en="Write to us">Bize yaz</h3><p><span data-en="Artist applications, partnerships and press">Sanatçı başvurusu, iş birliği ve basın</span><br><a href="mailto:info@aurasonicofficial.co.uk">info@aurasonicofficial.co.uk</a></p></div>
+    <div><h3 data-en="Newsletter">Mektup</h3><p><span data-en="Hear the new song first. One short letter a week at most.">Yeni şarkıyı ilk sen duy. Haftada en fazla bir kısa mektup.</span><br><a href="mektup" data-en="Join the list">Listeye katıl</a></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="dip">
+  <p class="hak">© 2026 AURA SONIC OFFICIAL GROUP. <span data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+  <p class="altbag"><a href="https://instagram.com/aurasonic.official" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCS59J8baS5L0ZgsQilf6nAA" target="_blank" rel="noopener">YouTube</a><a href="mektup" data-en="Newsletter">Mektup</a><a href="iletisim" data-en="Contact">İletişim</a><a href="privacy" data-en="Privacy">Gizlilik</a><a href="kosullar" data-en="Terms">Koşullar</a></p>
+</footer>
+
+<div class="mini" id="mini" hidden>
+  <button type="button" id="minical"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-cal" d="M8 5v14l11-7z"/><path class="i-dur" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg><span class="gizli">Çal / Durdur</span></button>
+  <p><strong></strong><span></span></p>
+  <i id="minicizgi"></i>
+</div>
+
+<script src="assets/vip/three.min.js" defer></script>
+<script src="assets/vip/aura.js" defer></script>
+<script src="assets/vip/klip.js" defer></script>
+<script src="assets/vip/ana.js" defer></script>
 </body>
 </html>
